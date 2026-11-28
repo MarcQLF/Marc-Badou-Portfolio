@@ -2,8 +2,8 @@
 
 Hands-on cybersecurity portfolio: incident handling, SIEM and packet analysis, enterprise network design, software QA testing, and the certifications I'm working through on the way to a SOC analyst role.
 
-<!-- TODO: replace with your real links -->
-📫 **Email:** marcbadouqlf@gmail.com · 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) · 📍 Mankato, Minnesota
+
+📫 **Email:** marcbadouqlf@gmail.com · 💼 **LinkedIn:** [linkedin.com/in/marcbadou](https://www.linkedin.com/in/marcbadou/) · 📍 Mankato, Minnesota
 
 ---
 
