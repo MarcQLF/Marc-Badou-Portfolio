@@ -114,3 +114,6 @@ We closed the project with a **live Show & Tell demo**, walking through real tes
 ---
 
 > **Note:** No real patient data was used. Quality Health is a training sandbox with mock data.
+
+## 🤝 Acknowledgments
+This write-up was organized and formatted with help from **Claude** (Anthropic's AI assistant), using my own project documents: my individual reflection, my ERD/DFD documentation, and our team's final presentation.
