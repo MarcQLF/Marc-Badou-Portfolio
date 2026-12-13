@@ -32,14 +32,14 @@ Relevant coursework: Information Warfare (CIS 450), Software Quality Assurance &
 - Network traffic analysis (Wireshark, tcpdump, Suricata)
 - Threat modeling & vulnerability assessment (PASTA)
 - Enterprise network design (OSPF, VLANs, hierarchical model)
-- Software testing & defect reporting
+- Software testing, defect reporting & traceability
 
 ## 🧰 Tools & Skills
 
 **Security:** Splunk (SPL) · Google SecOps / Chronicle · Wireshark · tcpdump · Suricata · Nmap · Kali Linux
 **Systems & Networking:** Linux command line · VirtualBox · TCP/IP & OSI model · OSPF · VLANs · access control & encryption
 **Programming & Data:** Python · SQL (DDL/DML, transactions, isolation levels) · C · C#
-**Testing:** User stories · test cases · defect reports · Trello · Cucumber
+**Testing:** User stories · test cases · defect reports · requirement traceability (RTM) · ERD / DFD modeling
 
 ---
 
@@ -81,15 +81,15 @@ A running journal documenting security incidents I investigated during the certi
 
 ---
 
-### 🧪 Software QA Capstone — Healthcare System Testing (CIS 480)
-*Fall 2026 · Team project*
+### 🧪 Software QA Capstone — Healthcare Patient Portal (CIS 480)
+*Fall 2026 · Team project · ✅ Completed*
 
-QA testing of **Quality Health**, a healthcare web application (appointment booking, lab results, bill paying) in a live QA sandbox.
+QA testing of **Quality Health**, a live healthcare patient portal (appointments, lab results, prescriptions, billing and insurance) for a scenario client, CuraLife Health Systems.
 
-- Built Context and Level 0 data-flow diagrams to define the system scope.
-- Wrote user stories and test cases, then executed them against the live system.
-- Found and logged real defects through the platform's defect-reporting tool.
-- Documented and defended scope decisions for a disputed module.
+- Reverse-engineered the database with SQL and built **ERDs and DFDs** for 27 tables, then used them to find rules the database doesn't enforce.
+- Wrote user stories and test cases and ran them against the live app; our team confirmed **22 defects**.
+- Found a **time-zone bug** that let patients book 3:00 AM appointments (slots calculated in UTC instead of local time).
+- Built a requirement traceability matrix, mapped defects to business risk, and presented them in a live demo.
 
 📄 [Full write-up](QA-Testing/Quality-Health-Capstone.md)
 
