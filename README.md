@@ -2,7 +2,6 @@
 
 Hands-on cybersecurity portfolio: incident handling, SIEM and packet analysis, enterprise network design, software QA testing, and the certifications I'm working through on the way to a SOC analyst role.
 
-
 📫 **Email:** marcbadouqlf@gmail.com · 💼 **LinkedIn:** [linkedin.com/in/marcbadou](https://www.linkedin.com/in/marcbadou/) · 📍 Mankato, Minnesota
 
 ---
@@ -30,14 +29,15 @@ Relevant coursework: Information Warfare (CIS 450), Software Quality Assurance &
 - Incident detection, handling & documentation
 - SIEM investigation (Splunk, Google SecOps / Chronicle)
 - Network traffic analysis (Wireshark, tcpdump, Suricata)
+- Active Directory attack & defense (Kerberoasting, password spraying, detection & remediation)
 - Threat modeling & vulnerability assessment (PASTA)
 - Enterprise network design (OSPF, VLANs, hierarchical model)
 - Software testing, defect reporting & traceability
 
 ## 🧰 Tools & Skills
 
-**Security:** Splunk (SPL) · Google SecOps / Chronicle · Wireshark · tcpdump · Suricata · Nmap · Kali Linux
-**Systems & Networking:** Linux command line · VirtualBox · TCP/IP & OSI model · OSPF · VLANs · access control & encryption
+**Security:** Splunk (SPL) · Google SecOps / Chronicle · Wireshark · tcpdump · Suricata · Nmap · NetExec · Rubeus · Kali Linux
+**Systems & Networking:** Windows Server / Active Directory · Linux command line · VirtualBox · TCP/IP & OSI model · OSPF · VLANs · access control & encryption
 **Programming & Data:** Python · SQL (DDL/DML, transactions, isolation levels) · C · C#
 **Testing:** User stories · test cases · defect reports · requirement traceability (RTM) · ERD / DFD modeling
 
@@ -45,27 +45,34 @@ Relevant coursework: Information Warfare (CIS 450), Software Quality Assurance &
 
 ## 🛡️ Security Projects
 
-### 📓 Incident Handler's Journal — Google Cybersecurity Certificate
-*October 2026*
+### 🛡️ Active Directory Attack & Defense Home Lab
+*December 2026 · self-built lab*
 
-A running journal documenting security incidents I investigated during the certificate's Detection and Response course.
+Built a **Windows Server 2025** Active Directory domain from scratch and ran a full attack-and-defense exercise against it.
 
-- Recorded each incident using the 5 W's (who, what, when, where, why) and the tools used to investigate.
-- Analyzed alerts and logs in **Splunk** (SPL searches) and **Google SecOps / Chronicle**.
-- Investigated packet captures and network alerts with **Wireshark, tcpdump, and Suricata**.
-- Followed the NIST incident response lifecycle: detection & analysis, containment, eradication, recovery.
+- Executed a complete attack chain: reconnaissance (**nmap**), password spraying (**NetExec**), and **Kerberoasting** (**Rubeus**).
+- Worked around modern Server 2025 defenses — AES-only Kerberos, enforced LDAP signing, and Windows Defender — to extract an AES256 service-ticket hash.
+- Detected the activity in Windows Security logs (Events **4769** & **4625**) and remediated: AES-only service accounts, an account lockout policy, and credential rotation.
 
-📄 [Full write-up](SOC-labs/Incident-Handlers-Journal.md)
+📄 [Full write-up](SOC-labs/AD-Home-Lab/README.md)
 
 ---
 
-### 🎯 Threat Modeling & Vulnerability Assessment — PASTA
-*2026*
+### 🎓 Google Cybersecurity Certificate
+*Completed October 2026 · Coursera, 9 courses*
 
+Hands-on portfolio artifacts I produced across the certificate's modules:
+
+**📓 Incident Handler's Journal** — *Detection & Response*
+- Documented security incidents using the 5 W's (who, what, when, where, why) and the tools used to investigate.
+- Analyzed alerts and logs in **Splunk** (SPL searches) and **Google SecOps / Chronicle**, and packet captures with **Wireshark, tcpdump, and Suricata**.
+- Followed the NIST incident response lifecycle: detection & analysis, containment, eradication, recovery.
+📄 [Full write-up](SOC-labs/Incident-Handlers-Journal.md)
+
+**🎯 Threat Modeling & Vulnerability Assessment (PASTA)** — *Assets, Threats & Vulnerabilities*
 - Applied the **PASTA** threat-modeling framework to an application scenario, from business objectives through attack modeling.
 - Wrote a vulnerability assessment report identifying threats, vulnerabilities, likelihood, and recommended remediations.
 - Covered common attack types: social engineering, malware, and web exploits.
-
 📄 [Full write-up](Projects/Threat-Modeling-PASTA.md)
 
 ---
@@ -78,32 +85,3 @@ A running journal documenting security incidents I investigated during the certi
 - Planned **dual data centers** (United States and Canada) for redundancy and availability.
 
 📄 [Full write-up](Network-labs/Enterprise-Network-Design.md)
-
----
-
-### 🧪 Software QA Capstone — Healthcare Patient Portal (CIS 480)
-*Fall 2026 · Team project · ✅ Completed*
-
-QA testing of **Quality Health**, a live healthcare patient portal (appointments, lab results, prescriptions, billing and insurance) for a scenario client, CuraLife Health Systems.
-
-- Reverse-engineered the database with SQL and built **ERDs and DFDs** for 27 tables, then used them to find rules the database doesn't enforce.
-- Wrote user stories and test cases and ran them against the live app; our team confirmed **22 defects**.
-- Found a **time-zone bug** that let patients book 3:00 AM appointments (slots calculated in UTC instead of local time).
-- Built a requirement traceability matrix, mapped defects to business risk, and presented them in a live demo.
-
-📄 [Full write-up](QA-Testing/Quality-Health-Capstone.md)
-
----
-
-## 🚧 In Progress
-
-- **SOC home lab** — VirtualBox lab with a Windows domain, Sysmon, and Splunk for practicing detections → [SOC-labs](SOC-labs/)
-- **AWS cloud labs** — hands-on practice for the Cloud Practitioner exam → [Cloud-labs](Cloud-labs/)
-- **Python security scripts** — small automation tools for log parsing → [Python-Projects](Python-Projects/)
-- **Certificates & badges** → [Certifications](Certifications/)
-
----
-
-## 📈 My Goal
-
-To start my career as a **SOC analyst**, grow into incident response, and keep building cloud security skills — earning Security+ and AWS certifications along the way.
