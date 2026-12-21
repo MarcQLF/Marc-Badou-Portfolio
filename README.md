@@ -59,21 +59,21 @@ Built a **Windows Server 2025** Active Directory domain from scratch and ran a f
 ---
 
 ### 🎓 Google Cybersecurity Certificate
-*Completed October 2026 · Coursera, 9 courses*
+*Completed October 2026 · Coursera* · [🔗 Verify badge](https://www.credly.com/badges/8f62da1d-184c-48dd-aaeb-5e0857610722/linked_in_profile)
 
-Hands-on portfolio artifacts I produced across the certificate's modules:
+Nine courses completed:
 
-**📓 Incident Handler's Journal** — *Detection & Response*
-- Documented security incidents using the 5 W's (who, what, when, where, why) and the tools used to investigate.
-- Analyzed alerts and logs in **Splunk** (SPL searches) and **Google SecOps / Chronicle**, and packet captures with **Wireshark, tcpdump, and Suricata**.
-- Followed the NIST incident response lifecycle: detection & analysis, containment, eradication, recovery.
-📄 [Full write-up](SOC-labs/Incident-Handlers-Journal.md)
+1. Foundations of Cybersecurity
+2. Play It Safe: Manage Security Risks
+3. Connect and Protect: Networks and Network Security
+4. Tools of the Trade: Linux and SQL
+5. Assets, Threats, and Vulnerabilities
+6. Sound the Alarm: Detection and Response
+7. Automate Cybersecurity Tasks with Python
+8. Put It to Work: Prepare for Cybersecurity Jobs
+9. Accelerate Your Job Search with AI
 
-**🎯 Threat Modeling & Vulnerability Assessment (PASTA)** — *Assets, Threats & Vulnerabilities*
-- Applied the **PASTA** threat-modeling framework to an application scenario, from business objectives through attack modeling.
-- Wrote a vulnerability assessment report identifying threats, vulnerabilities, likelihood, and recommended remediations.
-- Covered common attack types: social engineering, malware, and web exploits.
-📄 [Full write-up](Projects/Threat-Modeling-PASTA.md)
+Portfolio artifacts: 📓 [Incident Handler's Journal](SOC-labs/Incident-Handlers-Journal.md) · 🎯 [Threat Modeling & Vulnerability Assessment (PASTA)](Projects/Threat-Modeling-PASTA.md)
 
 ---
 
